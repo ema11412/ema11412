@@ -43,11 +43,11 @@
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h4>🃏 87 cartas ilustradas</h4>
-      Un mazo de 74 cartas con Capitanes, Hechiceras, el Emperador del Vacío, el Leviatán y la Tormenta Solar, más dos expansiones con 13 cartas que rompen las reglas. Las especiales tienen arte original, sonido y voz propia.
+      <h4>🃏 87 cartas pintadas a mano</h4>
+      Un mazo de 74 cartas con Capitanes, Hechiceras, el Emperador del Vacío, el Leviatán y la Tormenta Solar, más dos expansiones con 13 cartas que rompen las reglas. Todo el arte comparte un estilo pintado, y cada especial tiene su propio efecto al caer en la mesa, su sonido y su voz.
     </td>
     <td width="33%" valign="top">
-      <h4>🌋 29 eventos al azar</h4>
+      <h4>🌋 28 eventos al azar</h4>
       Motines, eclipses, lluvia de oro y niebla. Además hay dos paquetes con sabor tico: <b>Leyendas Ticas</b> (el Cadejos, la Llorona, la Cegua) y <b>Vida Tica</b> (la Suegra, Hacienda, el Marchamo, la Chancla).
     </td>
     <td width="33%" valign="top">
@@ -66,7 +66,7 @@
     </td>
     <td width="33%" valign="top">
       <h4>🎙️ Se escucha y se instala</h4>
-      Narrador y voces para cada personaje, banda sonora por lugar, rueda de gestos y lanzables en la mesa. Es una PWA pensada primero para el celular y permite reconectarse a una partida en curso.
+      Narrador y voces para cada personaje, banda sonora por lugar, rueda de gestos y lanzables en la mesa. Tiene <a href="https://space-pirates.orionyx.dev/videos">tráileres y una guía en video</a>. Es una PWA pensada primero para el celular y permite reconectarse a una partida en curso.
     </td>
   </tr>
 </table>
